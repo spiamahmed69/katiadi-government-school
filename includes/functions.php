@@ -137,5 +137,5 @@ function ic($name, $cls = 'ic') {
         'play' => '<circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4V8z"/>',
     ];
     $svg = $p[$name] ?? $p['info'];
-    return '<svg class="' . esc($cls) . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $svg . '</svg>';
+    return '<svg class="' . esc($cls) . '" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $svg . '</svg>';
 }
