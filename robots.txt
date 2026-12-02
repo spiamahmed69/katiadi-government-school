@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /includes/
+Sitemap: https://spproject.great-site.net/katiadi-government-school/sitemap.xml
