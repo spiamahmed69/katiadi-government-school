@@ -1,0 +1,14 @@
+{
+  "name": "কটিয়াদি সরকারি স্কুল",
+  "short_name": "কটিয়াদি স্কুল",
+  "description": "কটিয়াদি সরকারি স্কুল — নোটিশ, ফলাফল, রুটিন, ভর্তি ও আরও অনেক কিছু।",
+  "start_url": "/katiadi-government-school/",
+  "scope": "/katiadi-government-school/",
+  "display": "standalone",
+  "background_color": "#0B115E",
+  "theme_color": "#0B115E",
+  "icons": [
+    { "src": "/katiadi-government-school/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/katiadi-government-school/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
